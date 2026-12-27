@@ -24,4 +24,4 @@ The private project's recorded verification includes a passing production build 
 
 *Current local development build, captured for the portfolio.*
 
-<img width="1512" height="772" alt="clipboard" src="https://github.com/user-attachments/assets/ccd6ca4b-8f79-45b2-ab34-2711cb3575ec" />
+![NOCTURNE running locally: interactive living portrait](../assets/nocturne/live-local.jpg)
