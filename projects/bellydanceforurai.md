@@ -6,6 +6,16 @@ An interactive, bilingual satirical web experience about human judgment in the A
 
 **Explore the development review:** [Live web experience](https://bellydanceforurai.amu3dev.workers.dev/)
 
+## Product screenshots
+
+*Rendered development-review captures, including English desktop and Arabic mobile experiences.*
+
+![Human Approval Department on desktop](../assets/bellydanceforurai/english-desktop.png)
+
+<img src="../assets/bellydanceforurai/arabic-mobile.png" alt="Human Approval Department in Arabic on mobile" width="300">
+
+![Interactive scene gallery and gameplay captures](../assets/bellydanceforurai/interactive-scenes.jpg)
+
 ## Experience
 
 - Six playable satirical scenes and an additional hidden workshop.

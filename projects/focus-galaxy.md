@@ -4,6 +4,16 @@ A local-first visual priority planner for people who think spatially. Focus Gala
 
 **Try the web app:** [Live PWA](https://focus-galaxy.amu3dev.workers.dev/)
 
+## Product screenshots
+
+*Development QA captures with sample preset content.*
+
+![Galaxy Genesis starter worlds](../assets/focus-galaxy/desktop-genesis.png)
+
+![My Universe personalization](../assets/focus-galaxy/desktop-universe.png)
+
+<img src="../assets/focus-galaxy/mobile-explorer.png" alt="Mobile task orbit explorer" width="300">
+
 ## Product
 
 - Maps importance, urgency and effort to visual position, size and activity.

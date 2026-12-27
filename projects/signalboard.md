@@ -2,6 +2,12 @@
 
 SignalBoard is a contextual-intelligence product and consulting reference implementation. It turns fragmented market signals into workspace-aware, evidence-linked executive briefings and recommendations.
 
+## Early UI prototype
+
+*Historical dashboard prototype screenshot with illustrative sample data; not a screenshot of a verified production system.*
+
+![SignalBoard early dashboard prototype](../assets/signalboard/early-dashboard.png)
+
 ## Product
 
 - Structures information by company/workspace context.
