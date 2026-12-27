@@ -17,3 +17,9 @@ A collection of early experiments and foundational prototypes in mobile and web 
 React, React Native, Expo, JavaScript, Tailwind CSS, Vite and HTML/CSS. Related foundational exercises are available [in the public HTML/CSS repository](https://github.com/amu3dev/html_css).
 
 **Status:** early prototypes and learning experiments, not production products. This documentation showcase does not publish the privately maintained application source.
+
+## Product capture
+
+![Task app prototype running locally](../assets/mobile-web-prototypes/task-app.png)
+
+Actual local preview of the task-management prototype.
