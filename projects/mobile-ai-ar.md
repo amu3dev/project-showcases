@@ -1,10 +1,10 @@
-# Mobile AI / AR Research
+# InSightARLeans51
 
-A set of related mobile prototypes investigating how computer vision and contextual augmented-reality overlays could support a smart-glasses-style experience on an ordinary device.
+A mobile AI/AR prototype evolved through successive ThinkSight and InSightARLeans iterations, investigating how computer vision and contextual augmented-reality overlays could support a smart-glasses-style experience on an ordinary device.
 
-## Projects
+## Prototype evolution
 
-| Prototype | Focus |
+| Iteration | Focus |
 | --- | --- |
 | ThinkSight Touch AR | Camera-based touch overlay exploration |
 | ThinkSight | Mobile object-detection exploration |
@@ -17,9 +17,9 @@ React Native, Expo, Expo Camera, TensorFlow.js, COCO-SSD and SVG. The final inte
 
 ## Verification and readiness
 
-The InSightARLeans51 project summary records completion of its refactor backlog and internal demonstration readiness in May 2025. The other projects are R&D prototypes, not separate commercial releases.
+The InSightARLeans51 project summary records completion of its refactor backlog and internal demonstration readiness in May 2025. The earlier iterations are stages of the same R&D project, not separate commercial releases.
 
-**Status:** internal prototypes; no public app-store release or deployed customer usage is claimed. This repository documents the research; implementation source remains private.
+**Status:** internal prototype; no public app-store release or deployed customer usage is claimed. This repository documents the product and its development; implementation source remains private.
 
 ## Product capture
 
