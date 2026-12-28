@@ -8,7 +8,7 @@ This portfolio documents selected independent product, engineering and research 
 | [SignalBoard](projects/signalboard.md) | evidence-linked contextual intelligence and executive briefings. |
 | [NOCTURNE](projects/nocturne.md) | immersive interactive portrait using WebGL and accessible responsive design. |
 | [BellyDanceForUrAI](projects/bellydanceforurai.md) | interactive bilingual satire about responsible human–AI collaboration. |
-| [Mobile AI / AR Research](projects/mobile-ai-ar.md) | camera-based recognition and contextual overlays across related prototypes. |
+| [InSightARLeans51](projects/mobile-ai-ar.md) | mobile AI/AR prototype integrating camera-based recognition and contextual overlays, evolved through ThinkSight iterations. |
 | [Advisory Platform & Consulting Portfolio](projects/advisory-portfolio.md) | structured product and technology advisory materials. |
 | [Mobile & Web Prototypes](projects/mobile-web-prototypes.md) | goal tracking, interactions, games and task management. |
 
