@@ -23,7 +23,6 @@ All original proprietary implementation and detailed product roadmaps are privat
 | [BellyDanceForUrAI](projects/bellydanceforurai.md) | interactive bilingual satire about responsible human–AI collaboration. |
 | [InSightARLeans51](projects/mobile-ai-ar.md) | mobile AI/AR prototype integrating camera-based recognition and contextual overlays, evolved through ThinkSight iterations. |
 | [Advisory Platform & Consulting Portfolio](projects/advisory-portfolio.md) | structured product and technology advisory materials. |
-| [Mobile & Web Prototypes](projects/mobile-web-prototypes.md) | goal tracking, interactions, games and task management. |
 | [Imaginary World](projects/private-product-prototypes.md#imaginary-world) | bilingual interactive storybook. |
 | [Healthy Meal](projects/private-product-prototypes.md#healthy-meal) | meal planning mobile prototype. |
 | [LifeLoop](projects/private-product-prototypes.md#lifeloop) | local-first focus and reflection prototype. |
