@@ -17,7 +17,7 @@ React, Vite, WebGL/GLSL, Web Audio API, CSS.
 
 The private project's recorded verification includes a passing production build and focused Chromium browser checks. Historical GPU and ocular checks recorded 9/9 composition directions and 18/18 eye cases; these are narrowly scoped checks, not cross-device certification.
 
-**Status:** interactive prototype under development; no public live link is claimed here. This is a documentation showcase; the source is maintained privately.
+**Status:** public pre-commercial interactive web/PWA demonstration, not a claim of commercial launch. [Open the live demonstration](https://nocturne.amu3dev.workers.dev/). This is a documentation showcase; the implementation source remains private and original proprietary rights are reserved.
 
 
 ## Product screenshot
