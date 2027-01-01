@@ -24,7 +24,7 @@ The independent portfolio includes both open-source community contributions and 
 | [ProofLayer](https://github.com/amu3dev/prooflayer) | MIT | Separate commercial development; agent-assisted career intelligence is a future direction. |
 | [Gemini Consultant MCP](https://github.com/amu3dev/gemini-consultant-mcp) | MIT | Separate commercial development for professional AI consulting workflows; additional capabilities are planned. |
 | [Zekr](https://github.com/amu3dev/Zekr) | MIT | Separate private continuation; further product enhancements are planned. |
-| [Codex Consultant MCP](https://github.com/amu3dev/codex-consultant) | MIT | Open-source developer tooling contribution. |
+| [Codex Consultant MCP](https://github.com/amu3dev/codex-consultant) | MIT | Separate private commercial development for professional engineering consultation workflows; additional capabilities are planned. |
 
 MIT rights already granted to the community editions remain unchanged. Private commercial additions, plans, and implementation are not part of those public editions. A separate private development track does not imply a commercially launched product or delivered features beyond the documented evidence.
 
