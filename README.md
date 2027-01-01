@@ -27,6 +27,8 @@ All original proprietary implementation and detailed product roadmaps are privat
 | [Imaginary World](projects/private-product-prototypes.md#imaginary-world) | bilingual interactive storybook. |
 | [Healthy Meal](projects/private-product-prototypes.md#healthy-meal) | meal planning mobile prototype. |
 | [LifeLoop](projects/private-product-prototypes.md#lifeloop) | local-first focus and reflection prototype. |
+| [Hermes–Codex Supervisor](projects/hermes-codex-supervisor.md) | read-only agent observation, independent review and human-controlled escalation. |
+| [Origin & Oak](projects/origin-and-oak.md) | bilingual storefront prototype with simulated checkout. |
 
 ## 2. Open-source community contributions — published under MIT
 
