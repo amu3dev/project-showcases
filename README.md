@@ -42,3 +42,5 @@ MIT rights already granted to community editions remain unchanged. The private c
 ## Showcase and rights
 
 The descriptions distinguish approved public demonstrations from internal prototypes and documented validation from commercial outcomes. This repository is documentation-only; no private application code is included. Third-party materials retain their applicable license and ownership. Access to a demo or showcase does not grant commercial rights in proprietary implementation.
+
+The original showcase material is covered by the [rights-reserved notice](LICENSE); separately linked MIT community editions keep their own licenses.
